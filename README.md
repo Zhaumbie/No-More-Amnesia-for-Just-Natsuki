@@ -134,14 +134,14 @@ Turns out, giving a digital person an increasingly detailed recollection of pote
 ---
 
 ## Installation
-1. [Back up your persistent data first.](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/04:-FAQ#can-i-back-up-my-save)) I am going to keep saying this forever.
+1. [Back up your persistent data first.](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/04:-FAQ#can-i-back-up-my-save) I am going to keep saying this forever.
 2. Download the latest release.
 3. Copy `no_more_amnesia.rpy` into your Just Natsuki `submods/` folder.
 4. Launch Just Natsuki.
 5. It's already working. Ta-da!
 
 ## Uninstallation
-1. [Back up your persistent data first.](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/04:-FAQ#can-i-back-up-my-save)) I am going to keep saying this forever.
+1. [Back up your persistent data first.](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/04:-FAQ#can-i-back-up-my-save) I am going to keep saying this forever.
 2. Copy `no_more_amnesia_uninstaller.rpy` into your Just Natsuki `submods` folder.
 3. Launch Just Natsuki.
 4. Open the Chat menu.
